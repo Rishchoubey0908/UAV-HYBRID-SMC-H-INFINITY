@@ -1,13 +1,7 @@
 # UAV Hybrid SMC and H-Infinity Controller
 
 ## Overview
-This project implements a Hybrid Sliding Mode Control (SMC) and H-Infinity control strategy for UAV heading and attitude control.
-
-The objective is to improve:
-- Robustness against disturbances
-- Tracking performance
-- Stability under uncertainties
-- Control accuracy compared to conventional controllers
+The plots demonstrate perfect tracking convergence. At t=4sec to t=6sec , when the severe wind gust hits the UAV, the H-infinity compensator suppresses the energy boundary layer, causing only a negligible transient deviation in the sliding surface , while the Super-Twisting algorithm ensures zero steady-state tracking error without any high-frequency chattering.
 
 ## Features
 - Sliding Mode Controller (SMC)
@@ -52,7 +46,6 @@ The hybrid approach aims to exploit the advantages of both methods.
 
 ## Author
 
-Rishabh Choubey
+Rishabh
 
-M.Tech Student
-Embedded Systems and Control
+M.Tech (control system)
